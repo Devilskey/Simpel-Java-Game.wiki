@@ -1,5 +1,3 @@
-# Scenes
-
 Scenes are the main way to make a level or world. The scene system work by using the abstract class Scene and the SceneManager to switch scenes. In the Main.Java is the following line of code `SceneManager.SwitchLoadedScene(new MainScene());` This makes sure the MainScene is loaded first in the whole project.
 
 ## Create new Scene
@@ -29,8 +27,3 @@ public class BlankScene extends Scene {
 
 If you want to use the script on startup then go to main.java and instead of MainScene put your scene in the following line of code `SceneManager.SwitchLoadedScene(new MainScene())`
 
-# Entities
-
-# Tiles And sprites
-
-# SceneMapLoader
