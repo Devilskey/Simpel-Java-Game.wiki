@@ -22,14 +22,18 @@ public class BlankScene extends Scene {
 }
 
 ```
-![Screenshot from 2024-05-21 16-21-27](https://github.com/Devilskey/Simpel-Java-Game/assets/75372150/fd406105-f5e4-4ada-ad97-93198ed80f33)
 
-
-# Switch Scene
+## Switching Scene
 
 If you want to use the script on startup then go to main.java and instead of MainScene put your scene in the following line of code `SceneManager.SwitchLoadedScene(new MainScene())`
 
-# Adding tiles using SceneMapLoader
+![Screenshot from 2024-05-21 16-21-27](https://github.com/Devilskey/Simpel-Java-Game/assets/75372150/fd406105-f5e4-4ada-ad97-93198ed80f33)
+
+# Adding tiles 
+
+To add tiles into your scene we need to use the Tile object. 
+
+# Loading a map from an Tiles
 
 # Adding camera movement
 
