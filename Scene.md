@@ -22,6 +22,7 @@ public class BlankScene extends Scene {
 }
 
 ```
+![Screenshot from 2024-05-21 16-21-27](https://github.com/Devilskey/Simpel-Java-Game/assets/75372150/fd406105-f5e4-4ada-ad97-93198ed80f33)
 
 
 # Switch Scene
