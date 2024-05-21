@@ -24,11 +24,10 @@ public class BlankScene extends Scene {
 }
 
 ```
-If you want to use the script on startup then go to main.java and instead of MainScene put your scene in the following line of code `SceneManager.SwitchLoadedScene(new MainScene())`
 
 ## Switch Scene
 
-
+If you want to use the script on startup then go to main.java and instead of MainScene put your scene in the following line of code `SceneManager.SwitchLoadedScene(new MainScene())`
 
 # Entities
 
